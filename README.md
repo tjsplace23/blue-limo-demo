@@ -2,7 +2,7 @@
 
 A modern, mobile-first concept site for **Blue Limo Bus Sydney**, a premium party bus business in Sydney, Australia.
 
-🔗 **Live demo:** https://YOUR-USERNAME.github.io/REPO-NAME/
+🔗 **Live demo:** https://tjsplace23.github.io/blue-limo-demo/
 
 ## About
 
