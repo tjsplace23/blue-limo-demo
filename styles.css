@@ -321,6 +321,17 @@ footer .blurb { color: var(--muted); font-size: 0.92rem; max-width: 280px; margi
 .bus-card .specs li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); flex: none; }
 .bus-card .btn { margin-top: auto; justify-content: center; }
 
+/* Steps — "how the night runs" */
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; counter-reset: step; }
+.step { position: relative; background: var(--navy-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 22px; }
+.step::before { counter-increment: step; content: counter(step); display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg,var(--gold-bright),var(--gold)); color: #1a1206; font-weight: 800; font-family: 'Inter'; margin-bottom: 16px; }
+.step h4 { font-family: 'Inter'; font-size: 1rem; font-weight: 600; margin-bottom: 6px; }
+.step p { color: var(--muted); font-size: 0.88rem; }
+
+/* Pill list (inline tags) */
+.pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.pills span { background: var(--navy-2); border: 1px solid var(--line); color: var(--ink); font-size: 0.86rem; padding: 8px 15px; border-radius: 100px; }
+
 /* FAQ accordion */
 .faq { max-width: 820px; margin: 0 auto; }
 .faq details { border: 1px solid var(--line); border-radius: 12px; background: var(--navy-2); margin-bottom: 12px; overflow: hidden; }
@@ -342,6 +353,7 @@ footer .blurb { color: var(--muted); font-size: 0.92rem; max-width: 280px; margi
   .split.flip .split-media { order: -1; }
   .amenities { grid-template-columns: repeat(2, 1fr); }
   .fleet { grid-template-columns: 1fr; max-width: 460px; margin: 0 auto; }
+  .steps { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 640px) {
   .nav-links { display: none; }
@@ -352,5 +364,6 @@ footer .blurb { color: var(--muted); font-size: 0.92rem; max-width: 280px; margi
   .hero-stats { gap: 22px; }
   .fab { display: block; }
   .amenities { grid-template-columns: 1fr 1fr; }
+  .steps { grid-template-columns: 1fr; }
   .page-hero { padding: 140px 0 56px; }
 }
